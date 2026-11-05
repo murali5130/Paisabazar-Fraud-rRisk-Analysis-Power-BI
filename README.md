@@ -4,9 +4,6 @@ An interactive Power BI dashboard that turns 100,000 monthly customer credit rec
 
 ![Dashboard] <img width="1455" height="745" alt="image" src="https://github.com/user-attachments/assets/e99c9540-1c0e-4ff8-a7ba-97c424b4673c" />
 
-
-**Live Dashboard:** <add your Power BI Service / published link here>
-
 ## Business Problem
 Lending teams need a single view of portfolio health. Which applications are high risk, what drives that risk, and where should credit-gating rules be tightened? This dashboard answers those questions from eight months of customer data.
 
